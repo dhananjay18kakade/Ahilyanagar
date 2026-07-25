@@ -1,0 +1,6 @@
+@Ahilyanagar_HostAddress = http://localhost:5234
+
+GET {{Ahilyanagar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
